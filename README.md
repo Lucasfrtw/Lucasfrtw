@@ -1,40 +1,41 @@
 # Lucas Freitas
 
-### Full-Stack Developer · Business Automation · API Integration
+**Full-stack development · Automation · API integration**
 
-I build practical software for business workflows, data processing, integrations and desktop tools. Based in Brazil, studying Computer Science and open to remote freelance collaborations.
+I build software for practical business problems: internal dashboards, data pipelines, integrations and desktop utilities. Computer Science student based in Brazil, open to remote freelance and contract opportunities.
 
-## Selected projects
+## Featured project — FlowLab
 
-| Project | What it demonstrates | Stack | Build |
+[**FlowLab / OpsBoard**](https://github.com/Lucasfrtw/OpsBoard) is a workflow experiment studio that compares operational scenarios before changing a real process. Adjust demand, staffing and automation assumptions; inspect queue pressure, throughput and waiting time; export the experiment for review.
+
+The model is deterministic and uses fictional inputs. It makes assumptions visible rather than promising unmeasured savings.
+
+[Explore the simulator source](https://github.com/Lucasfrtw/OpsBoard/tree/main/docs) · [Browser checks & screenshots](https://github.com/Lucasfrtw/OpsBoard/actions/workflows/browser.yml) · [Installation](https://github.com/Lucasfrtw/OpsBoard#run-locally)
+
+## Selected work
+
+| Project | Business problem | Technology | CI |
 | --- | --- | --- | --- |
-| [**OpsBoard**](https://github.com/Lucasfrtw/OpsBoard) | Business dashboards & workflow management | Node.js · SQLite | [![CI](https://github.com/Lucasfrtw/OpsBoard/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/OpsBoard/actions) |
-| [**DataFlow**](https://github.com/Lucasfrtw/DataFlow) | Data cleaning, validation & reporting | Python · CSV | [![CI](https://github.com/Lucasfrtw/DataFlow/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/DataFlow/actions) |
-| [**PixelDesk**](https://github.com/Lucasfrtw/PixelDesk) | Batch image conversion & resizing | Python · Pillow · Tkinter | [![CI](https://github.com/Lucasfrtw/PixelDesk/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/PixelDesk/actions) |
-| [**SupportHub**](https://github.com/Lucasfrtw/SupportHub) | Discord customer support automation | Python · Discord API | [![CI](https://github.com/Lucasfrtw/SupportHub/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/SupportHub/actions) |
-| [**APIForge**](https://github.com/Lucasfrtw/APIForge) | Authentication & resource ownership | Node.js · SQLite · scrypt | [![CI](https://github.com/Lucasfrtw/APIForge/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/APIForge/actions) |
-| [**SyncEngine**](https://github.com/Lucasfrtw/SyncEngine) | Inventory reconciliation & integration | C# · .NET | [![CI](https://github.com/Lucasfrtw/SyncEngine/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/SyncEngine/actions) |
+| [**OpsBoard**](https://github.com/Lucasfrtw/OpsBoard) | Organize work and compare operational changes | Node.js, SQLite, Docker | [![CI](https://github.com/Lucasfrtw/OpsBoard/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/OpsBoard/actions) |
+| [**DataFlow**](https://github.com/Lucasfrtw/DataFlow) | Clean and reconcile inconsistent customer records | Python, CSV, Decimal | [![CI](https://github.com/Lucasfrtw/DataFlow/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/DataFlow/actions) |
+| [**PixelDesk**](https://github.com/Lucasfrtw/PixelDesk) | Prepare product photos locally in batches | Python, Pillow, Tkinter | [![CI](https://github.com/Lucasfrtw/PixelDesk/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/PixelDesk/actions) |
+| [**SupportHub**](https://github.com/Lucasfrtw/SupportHub) | Track and manage community support requests | Python, Discord API, SQLite | [![CI](https://github.com/Lucasfrtw/SupportHub/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/SupportHub/actions) |
+| [**APIForge**](https://github.com/Lucasfrtw/APIForge) | Authenticate users and isolate their resources | Node.js, SQLite, scrypt | [![CI](https://github.com/Lucasfrtw/APIForge/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/APIForge/actions) |
+| [**SyncEngine**](https://github.com/Lucasfrtw/SyncEngine) | Reconcile supplier inventory without losing catalog data | C#, .NET, JSON | [![CI](https://github.com/Lucasfrtw/SyncEngine/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/SyncEngine/actions) |
 
 ## Services
 
-- Business process automation, scripts and data transformation
-- Full-stack dashboards and internal tools
-- REST APIs, authentication and integration workflows
-- Desktop applications and community support tooling
-
-## Engineering approach
-
-- Clear setup instructions and reproducible examples
-- Input validation and careful handling of credentials
-- Automated tests and continuous integration
-- Maintainable code and documented limitations
+- Python automation, CSV processing and reporting
+- Full-stack development, dashboards and REST APIs
+- Third-party integrations and desktop software
+- Bug fixing, testing and workflow improvement
 
 ## Technical toolkit
 
-**Python** · **JavaScript** · **Node.js** · **C#** · **SQL** · **REST APIs** · **Git** · **Playwright** · **Selenium**
+Python · JavaScript · Node.js · C# · SQL · Git · Playwright · Selenium · Docker
 
 ---
 
-These repositories are independent, AI-assisted portfolio prototypes using fictional sample data. They are not client deployments. Each README describes implemented features, setup and limitations.
+Independent portfolio demonstrations, not client deployments. Each repository documents setup, tests and current limitations.
 
-**Available for remote freelance collaborations.** Contact me via my Upwork profile or GitHub.
+**Open to remote collaborations.** Contact me through GitHub or my Upwork profile.
