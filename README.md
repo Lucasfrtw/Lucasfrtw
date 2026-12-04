@@ -1,35 +1,40 @@
-# Hi, I'm Lucas Freitas 👋
+# Lucas Freitas
 
-**Full-Stack Developer | Python, Node.js & Business Automation**
+### Full-Stack Developer · Business Automation · API Integration
 
-I build practical software for business workflows, data processing, API integrations and desktop applications. I'm a Computer Science student in Brazil, developing hands-on projects and open to remote freelance collaborations.
+I build practical software for business workflows, data processing, integrations and desktop tools. Based in Brazil, studying Computer Science and open to remote freelance collaborations.
+
+## Selected projects
+
+| Project | What it demonstrates | Stack | Build |
+| --- | --- | --- | --- |
+| [**OpsBoard**](https://github.com/Lucasfrtw/OpsBoard) | Business dashboards & workflow management | Node.js · SQLite | [![CI](https://github.com/Lucasfrtw/OpsBoard/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/OpsBoard/actions) |
+| [**DataFlow**](https://github.com/Lucasfrtw/DataFlow) | Data cleaning, validation & reporting | Python · CSV | [![CI](https://github.com/Lucasfrtw/DataFlow/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/DataFlow/actions) |
+| [**PixelDesk**](https://github.com/Lucasfrtw/PixelDesk) | Batch image conversion & resizing | Python · Pillow · Tkinter | [![CI](https://github.com/Lucasfrtw/PixelDesk/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/PixelDesk/actions) |
+| [**SupportHub**](https://github.com/Lucasfrtw/SupportHub) | Discord customer support automation | Python · Discord API | [![CI](https://github.com/Lucasfrtw/SupportHub/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/SupportHub/actions) |
+| [**APIForge**](https://github.com/Lucasfrtw/APIForge) | Authentication & resource ownership | Node.js · SQLite · scrypt | [![CI](https://github.com/Lucasfrtw/APIForge/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/APIForge/actions) |
+| [**SyncEngine**](https://github.com/Lucasfrtw/SyncEngine) | Inventory reconciliation & integration | C# · .NET | [![CI](https://github.com/Lucasfrtw/SyncEngine/actions/workflows/ci.yml/badge.svg)](https://github.com/Lucasfrtw/SyncEngine/actions) |
+
+## Services
+
+- Business process automation, scripts and data transformation
+- Full-stack dashboards and internal tools
+- REST APIs, authentication and integration workflows
+- Desktop applications and community support tooling
+
+## Engineering approach
+
+- Clear setup instructions and reproducible examples
+- Input validation and careful handling of credentials
+- Automated tests and continuous integration
+- Maintainable code and documented limitations
 
 ## Technical toolkit
 
-- **Languages:** Python, JavaScript, C#
-- **Web & APIs:** Node.js, Express.js, REST APIs, HTML, CSS
-- **Automation:** Playwright, Selenium, Python scripting
-- **Data & tools:** SQL, SQLite, Git, GitHub
+**Python** · **JavaScript** · **Node.js** · **C#** · **SQL** · **REST APIs** · **Git** · **Playwright** · **Selenium**
 
-## Portfolio
+---
 
-| Project | Focus | Stage |
-| --- | --- | --- |
-| [OpsBoard](https://github.com/Lucasfrtw/OpsBoard) | Business dashboard and REST API | Initial prototype |
-| [DataFlow](https://github.com/Lucasfrtw/DataFlow) | CSV processing and reporting | Initial prototype |
-| [PixelDesk](https://github.com/Lucasfrtw/PixelDesk) | Batch image processing | Initial prototype |
-| [SupportHub](https://github.com/Lucasfrtw/SupportHub) | Discord support workflows | Initial prototype |
-| [APIForge](https://github.com/Lucasfrtw/APIForge) | Backend and API security | In development |
-| [SyncEngine](https://github.com/Lucasfrtw/SyncEngine) | .NET data integration | In development |
+These repositories are independent, AI-assisted portfolio prototypes using fictional sample data. They are not client deployments. Each README describes implemented features, setup and limitations.
 
-These are independent portfolio projects, not client engagements. They are built to demonstrate practical engineering skills and are iterated over time.
-
-## How I can help
-
-- Automate repetitive workflows and data processing
-- Build custom dashboards, APIs and web applications
-- Integrate third-party services
-- Develop desktop utilities and support tools
-
-**Available for remote freelance projects.** Get in touch through my Upwork profile or GitHub.
-
+**Available for remote freelance collaborations.** Contact me via my Upwork profile or GitHub.
